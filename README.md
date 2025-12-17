@@ -20,4 +20,4 @@ BACKUP_TAG is where you can provide the string to match in Backup file. Use of t
 
 Use the following to run the script
 
->python3 dnac_backup.py
+>python3 delete_backup.py
