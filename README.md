@@ -21,3 +21,6 @@ BACKUP_TAG is where you can provide the string to match in Backup file. Use of t
 Use the following to run the script
 
 >python3 delete_backup.py
+
+
+Create a logs directory in the dir where you run this script
