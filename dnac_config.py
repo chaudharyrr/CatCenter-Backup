@@ -1,0 +1,8 @@
+DNAC_IP = ''
+DNAC_PORT = '443'
+DNAC_USER = ''
+DNAC_PASSWORD = ''
+LOG_FILE = './logs/application_run.log'
+DEBUG_LEVEL = 'INFO'
+RETAIN_TIME_DAYS = 1.0
+BACKUP_TAG = ''
