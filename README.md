@@ -16,7 +16,7 @@ In the config file add details of Cat Center that you want to run backup delete 
 
 Provide the value of RETAIN_TIME_DAYS in number of days
 
-BACKUP_TAG is where you can provide the string to match in Backup file. Use of this would requirem uncommenting a section in dnac_backup.py file that deal with this
+BACKUP_TAG is where you can provide the string to match in Backup file. Use of this would requirem uncommenting a section in delet_backup.py file that deal with this
 
 Use the following to run the script
 
